@@ -1,0 +1,60 @@
+# Weekly history scan 2026-12-06, false positive: extension public key or test vector
+002171277ada3589a0b5c89a9834a26b75a82e73:packages/ardiacore/extensions/ublock-lite-settings/manifest.json:generic-api-key:5
+06ad9f7f3b4c0270ce497d56953af54a2fc299e3:packages/ardiacore/extensions/protected-video-ua/manifest.json:generic-api-key:5
+94c15526d2a49eb67b1f6ea0bbbdf40d469d0b0b:packages/sync/tests/fixtures/sync-vectors/kotlin/manifest.json:generic-api-key:82
+94c15526d2a49eb67b1f6ea0bbbdf40d469d0b0b:packages/sync/tests/fixtures/sync-vectors/swift/manifest.json:generic-api-key:82
+b95c51444cfea257de893d4579d3da3e489e05b7:spikes/nncore-host/fixtures/component/manifest.json:generic-api-key:5
+e2c3bf5eb9210d328263487373e1df9a22e3adc1:packages/cef/patches/test/ext/manifest.json:generic-api-key:5
+# Weekly history scan 2026-12-06, false positive: extension public key
+002171277ada3589a0b5c89a9834a26b75a82e73:packages/ardiacore/scripts/ubo.sh:generic-api-key:8
+969d2af769af179b9b8147c835b45c3fa65779e5:packages/cef/scripts/setup.sh:generic-api-key:72
+e6b523215a1f3293fbabdc432bf4465c799da3c9:packages/cef/scripts/ubol.sh:generic-api-key:14
+# Weekly history scan 2026-12-06, false positive: SF Symbols path data under icon names containing 'key'
+0909e700deb74518e0ae011610cb9d0b06761950:packages/demo/src/shims/web/symbols/data.ts:generic-api-key:827
+0909e700deb74518e0ae011610cb9d0b06761950:packages/demo/src/shims/web/symbols/data.ts:generic-api-key:828
+0909e700deb74518e0ae011610cb9d0b06761950:packages/demo/src/shims/web/symbols/data.ts:generic-api-key:881
+0909e700deb74518e0ae011610cb9d0b06761950:packages/demo/src/shims/web/symbols/data.ts:generic-api-key:888
+35e0d0b9c5d2ec41956f1cf8bf3bae549bd25826:apps/linux/src/shims/web/symbols/data.ts:generic-api-key:767
+35e0d0b9c5d2ec41956f1cf8bf3bae549bd25826:apps/linux/src/shims/web/symbols/data.ts:generic-api-key:768
+35e0d0b9c5d2ec41956f1cf8bf3bae549bd25826:apps/linux/src/shims/web/symbols/data.ts:generic-api-key:813
+35e0d0b9c5d2ec41956f1cf8bf3bae549bd25826:apps/linux/src/shims/web/symbols/data.ts:generic-api-key:819
+5c83de01bdbdadd893fb27d3606c015d5e9c7cfa:apps/demo/src/shims/web/symbols/data.ts:generic-api-key:770
+5c83de01bdbdadd893fb27d3606c015d5e9c7cfa:apps/demo/src/shims/web/symbols/data.ts:generic-api-key:771
+5c83de01bdbdadd893fb27d3606c015d5e9c7cfa:apps/demo/src/shims/web/symbols/data.ts:generic-api-key:819
+5c83de01bdbdadd893fb27d3606c015d5e9c7cfa:apps/demo/src/shims/web/symbols/data.ts:generic-api-key:826
+67caf0bee582bdaa052f8445486c03c33b6ebb17:apps/demo/src/shims/web/symbols/data.ts:generic-api-key:726
+67caf0bee582bdaa052f8445486c03c33b6ebb17:apps/demo/src/shims/web/symbols/data.ts:generic-api-key:727
+67caf0bee582bdaa052f8445486c03c33b6ebb17:apps/demo/src/shims/web/symbols/data.ts:generic-api-key:769
+72a9f343fcb3ad25ef3243c03bacb4de89ff695d:apps/demo/src/shims/web/symbols/data.ts:generic-api-key:774
+72a9f343fcb3ad25ef3243c03bacb4de89ff695d:apps/demo/src/shims/web/symbols/data.ts:generic-api-key:775
+72a9f343fcb3ad25ef3243c03bacb4de89ff695d:apps/demo/src/shims/web/symbols/data.ts:generic-api-key:823
+72a9f343fcb3ad25ef3243c03bacb4de89ff695d:apps/demo/src/shims/web/symbols/data.ts:generic-api-key:830
+d01c0c0de7382b485e0732104207beaadf117939:apps/demo/src/shims/web/symbols/data.ts:generic-api-key:792
+# Weekly history scan 2026-12-06, false positive: search-bang URL query parameter
+0cb7eebc657b04eee1bacd05f5fd81117c0207f6:packages/core/src/bangList.ts:generic-api-key:10252
+# Weekly history scan 2026-12-06, false positive: Atlassian account ID in a test assertion
+1ad334c9fb17052bfee409de7db430f6bb6258d4:engine/ardiacore-linux/tests/live_provider_contract.test.mjs:atlassian-api-token:282
+# Weekly history scan 2026-12-06, false positive: 40-hex engine cache key (git SHA)
+24a83e97908172f6e3c2c23a4d45dd1b37806031:docs/proofs/2391/frames.json:generic-api-key:93
+526fb2fb3a1ccc218806e71214e70be89575a3e1:scripts/windows/engine/prebuilt.json:generic-api-key:5
+7e10e213dcd8ae399b206b99690db0368da3037b:scripts/windows/engine/prebuilt.json:generic-api-key:5
+90c3c61442446561479463a79724cdd47b24337f:scripts/windows/engine/prebuilt.json:generic-api-key:5
+b2b071e6f9bcc9419d24f3ae63976fb41073cceb:scripts/windows/engine/prebuilt.json:generic-api-key:5
+b384e45b458f15c8464ca4646f2aeb70574aa87a:scripts/windows/engine/prebuilt.json:generic-api-key:5
+ba5c16a5cee2c52002428e8c4911e9b3a0a64f48:scripts/windows/engine/prebuilt.json:generic-api-key:5
+ccfdf32864f94b3572d362d782e9349c01fc52f9:scripts/windows/engine/prebuilt.json:generic-api-key:5
+# Weekly history scan 2026-12-06, false positive: metric name
+277bf39f2096cbd77b6e012575a411d37bb92a30:apps/dashboard/src/server/regressions.ts:generic-api-key:35
+70a54b0d599fd3f044c1acc79e1ea4621f1eb6c6:scripts/mac/webui-bench/gate.mjs:generic-api-key:34
+70a54b0d599fd3f044c1acc79e1ea4621f1eb6c6:scripts/mac/webui-bench/gate.mjs:generic-api-key:54
+# Weekly history scan 2026-12-06, false positive: PostHog phc_ project key, public by design
+4c1b690f4409dd99cc1e22532712e68cc1499cf3:apps/site/src/data/telemetry.ts:generic-api-key:18
+4c1b690f4409dd99cc1e22532712e68cc1499cf3:apps/site/src/scripts/support.ts:generic-api-key:11
+65c7ebf7e53ca5d5c67d29f4912b564418356190:apps/browser/src/telemetry/config.ts:generic-api-key:7
+f0c222558f5b9b2e600b2be47c610f31bbc90ee3:apps/site/nginx.conf:generic-api-key:107
+# Weekly history scan 2026-12-06, false positive: synthetic import fixture
+6a625209e0bd3078adfc7a56d147b57d6f14cd09:packages/import/fixtures/secrets.json:generic-api-key:3
+7f80918a8d2c9c1a0004e231b2023c6c5251485a:packages/import/fixtures/secrets.json:generic-api-key:3
+969d2af769af179b9b8147c835b45c3fa65779e5:packages/import/fixtures/secrets.json:generic-api-key:3
+# Weekly history scan 2026-12-06, false positive: synthetic self-check fixture
+7257f784b37b9021410d4d13ce0b516229b8fc61:packages/expo-windows/src/selfCheck/importFiles.ts:generic-api-key:82
