@@ -58,3 +58,47 @@ f0c222558f5b9b2e600b2be47c610f31bbc90ee3:apps/site/nginx.conf:generic-api-key:10
 969d2af769af179b9b8147c835b45c3fa65779e5:packages/import/fixtures/secrets.json:generic-api-key:3
 # Weekly history scan 2026-12-06, false positive: synthetic self-check fixture
 7257f784b37b9021410d4d13ce0b516229b8fc61:packages/expo-windows/src/selfCheck/importFiles.ts:generic-api-key:82
+# Weekly history scan 2026-12-06, false positive: synthetic test fixture
+43cbe8af1125d1cd272f00bd34c84248e7d3b438:apps/cli/tests/test_feedback.py:aws-access-token:152
+43cbe8af1125d1cd272f00bd34c84248e7d3b438:apps/cli/tests/test_feedback.py:curl-auth-user:173
+43cbe8af1125d1cd272f00bd34c84248e7d3b438:apps/cli/tests/test_feedback.py:gitlab-pat:152
+43cbe8af1125d1cd272f00bd34c84248e7d3b438:apps/cli/tests/test_feedback.py:jwt:154
+43cbe8af1125d1cd272f00bd34c84248e7d3b438:apps/cli/tests/test_feedback.py:stripe-access-token:151
+4b7973c3c88bc0c46a97108355b754890adecee6:infra/feedback/test/unit.test.mjs:aws-access-token:144
+4b7973c3c88bc0c46a97108355b754890adecee6:infra/feedback/test/unit.test.mjs:generic-api-key:180
+4b7973c3c88bc0c46a97108355b754890adecee6:infra/feedback/test/unit.test.mjs:jwt:138
+4f592f5b26d96749f95225d435271e5eb796fcab:apps/cli/tests/test_browse_changes.py:generic-api-key:368
+4fa66e385fabae91f36d0ce362ca138ad1a16895:engine/ardiacore-linux/tests/test_import_followups.py:generic-api-key:54
+548b7471bd25bd9342cac1f4d4f4e67c53ba63b1:apps/browser/src/state/automation/devToolsEngine.test.mjs:generic-api-key:339
+548b7471bd25bd9342cac1f4d4f4e67c53ba63b1:apps/browser/src/state/automation/devToolsEngine.test.mjs:generic-api-key:344
+548b7471bd25bd9342cac1f4d4f4e67c53ba63b1:apps/browser/src/state/automation/socketDevToolsInspect.test.mjs:generic-api-key:154
+548b7471bd25bd9342cac1f4d4f4e67c53ba63b1:apps/browser/src/state/automation/socketDevToolsInspect.test.mjs:generic-api-key:308
+548b7471bd25bd9342cac1f4d4f4e67c53ba63b1:apps/browser/src/state/automation/socketDevToolsInspect.test.mjs:generic-api-key:347
+58c4cead76c7de065497bb88565dee24faa34a59:apps/browser/src/platform/pageScriptFieldProviders.test.mjs:generic-api-key:615
+69dcc6dbfbdf49dc1ffca5547f0d32f6871d2e30:scripts/lib/worktree-deps.test.mjs:generic-api-key:935
+69dcc6dbfbdf49dc1ffca5547f0d32f6871d2e30:scripts/lib/worktree-deps.test.mjs:generic-api-key:997
+6b211fdc0e1bd9a2eed92fa94d1658c2bb92ecc5:packages/sync/tests/LegacyMigrationTests.swift:generic-api-key:375
+992be52bd7246ee7c2bbe1e1a2cb136520fcf09d:apps/browser/src/state/telemetry/sanitize.test.mjs:generic-api-key:423
+992be52bd7246ee7c2bbe1e1a2cb136520fcf09d:engine/ardiacore-linux/tests/live_services.test.mjs:generic-api-key:118
+992be52bd7246ee7c2bbe1e1a2cb136520fcf09d:engine/ardiacore-linux/tests/live_services.test.mjs:generic-api-key:294
+b2a689d0b2514c422ef43c2a69f96fc5c2769d4b:apps/browser/src/platform/pageScriptFieldProviders.test.mjs:generic-api-key:599
+c46b5e1cd60830250996616b456e9b112dc9d846:packages/sync/tests/SyncCoreTests.swift:generic-api-key:63
+d5716746b99b2d74d14e245f543d6c071bf68395:infra/feedback/test/unit.test.mjs:curl-auth-header:175
+d5716746b99b2d74d14e245f543d6c071bf68395:infra/feedback/test/unit.test.mjs:curl-auth-header:212
+d5716746b99b2d74d14e245f543d6c071bf68395:infra/feedback/test/unit.test.mjs:curl-auth-user:173
+d5716746b99b2d74d14e245f543d6c071bf68395:infra/feedback/test/unit.test.mjs:curl-auth-user:212
+dc31f6b605f00071a6fad293537c377d1285e653:apps/browser/src/state/automation/tabDiagnostics.test.mjs:generic-api-key:62
+e5109f0aaddc58fe6c490c49d7bbcd64f894ba29:packages/phone/android/src/test/java/com/ardia/browser/PageMadeDownloadsTest.kt:generic-api-key:13
+# Weekly history scan 2026-12-06, false positive: bundled copy of the search-bang list
+96b8c6e3e902c97cc33961419f3f47103b22a3bf:apps/ios/Packages/ArdiaKit/Sources/ArdiaShared/Scripts/ardia-core.js:generic-api-key:13768
+# Weekly history scan 2026-12-06, false positive: CocoaPods checksum
+c600a8f15543bd54c92e5d08e5db34dc138c5057:apps/phone/ios/Podfile.lock:generic-api-key:2524
+# Weekly history scan 2026-12-06, false positive: Ed25519 update-signing public key (test asserts it equals the shipped PEM)
+d657f1607c8f48287ab08ec9f5e784780a3952e0:scripts/linux/sign-update.test.mjs:generic-api-key:12
+# Weekly history scan 2026-12-06, false positive: fictional benchmark API docs (halyard.dev)
+f84eb8657b763df04b151d1d2110b1959e5a0870:apps/cli/bench/tasks/research/content/v2/pages.txt:curl-auth-user:21
+f84eb8657b763df04b151d1d2110b1959e5a0870:apps/cli/bench/tasks/research/content/v2/pages.txt:curl-auth-user:29
+f84eb8657b763df04b151d1d2110b1959e5a0870:apps/cli/bench/tasks/research/content/v2/pages.txt:curl-auth-user:38
+f84eb8657b763df04b151d1d2110b1959e5a0870:apps/cli/bench/tasks/research/content/v2/pages.txt:curl-auth-user:46
+f84eb8657b763df04b151d1d2110b1959e5a0870:apps/cli/bench/tasks/research/content/v3/api.json:generic-api-key:59
+f84eb8657b763df04b151d1d2110b1959e5a0870:apps/cli/bench/tasks/research/content/v3/api.json:generic-api-key:68
